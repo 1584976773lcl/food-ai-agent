@@ -1,0 +1,17 @@
+# requirements.txt
+# 
+# 作用：
+# 定义项目运行所需的 Python 第三方依赖包，
+# 确保在不同电脑上可复现运行环境。
+#
+# transformers  -> 图像识别模型（Vision AI）
+# torch         -> 深度学习模型运行引擎
+# requests      -> HTTP 请求 USDA API
+# python-dotenv -> 读取 .env 环境变量
+# Pillow        -> 图片处理支持
+
+transformers
+torch
+requests
+python-dotenv
+Pillow
